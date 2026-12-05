@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches LightPortfolioColors.background so there is no flash before Compose draws. -->
+    <color name="window_background">#FFF6F1EA</color>
+    <!-- NeoPOP ink: launcher icon and splash background in both themes. -->
+    <color name="neo_ink">#FF14111C</color>
+    <color name="ic_launcher_background">#FF14111C</color>
+</resources>

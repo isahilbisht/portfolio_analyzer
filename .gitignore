@@ -1,0 +1,31 @@
+# Secrets and machine-specific config
+local.properties
+*.keystore
+*.jks
+google-services.json
+
+# Gradle / build output
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+
+# Android Studio / IntelliJ: ignore everything except shared code style
+.idea/*
+!.idea/codeStyles/
+*.iml
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Paparazzi working renders (copies live in docs/screenshots; regenerate with
+# ./gradlew recordPaparazziDebug copyReadmeScreenshots)
+app/src/test/snapshots/

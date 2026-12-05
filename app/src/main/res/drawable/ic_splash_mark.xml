@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash icon: the same offset-squares mark. The splash API masks a 240dp canvas to a
+     160dp circle, so the art sits in the middle third. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <path
+        android:fillColor="#FFA855F7"
+        android:pathData="M102,102 L150,102 L150,150 L102,150 Z" />
+    <path
+        android:fillColor="#FFFF2E7E"
+        android:pathData="M90,90 L138,90 L138,138 L90,138 Z" />
+</vector>

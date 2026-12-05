@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window theme only; all in-app styling comes from the Compose NeoPOP theme. -->
+    <style name="Theme.PortfolioAnalyzer" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+
+    <!-- Launch theme: ink background with the offset-squares mark. MainActivity calls
+         installSplashScreen(), which switches to Theme.PortfolioAnalyzer afterwards. -->
+    <style name="Theme.PortfolioAnalyzer.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/neo_ink</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_mark</item>
+        <item name="postSplashScreenTheme">@style/Theme.PortfolioAnalyzer</item>
+    </style>
+</resources>

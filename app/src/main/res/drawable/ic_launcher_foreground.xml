@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NeoPOP mark: a violet square offset behind a pink square, like a hard shadow.
+     Sized for the 108dp adaptive-icon canvas; the art stays inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shadow square (violet) -->
+    <path
+        android:fillColor="#FFA855F7"
+        android:pathData="M45,45 L73,45 L73,73 L45,73 Z" />
+    <!-- Face square (pink) -->
+    <path
+        android:fillColor="#FFFF2E7E"
+        android:pathData="M35,35 L63,35 L63,63 L35,63 Z" />
+    <!-- Ink tick of a rising line on the face -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41,55 L47,49 L51,53 L57,45"
+        android:strokeColor="#FF14111C"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter"
+        android:strokeWidth="3" />
+</vector>
